@@ -17,7 +17,8 @@ const text = (value, max) => typeof value === 'string' ? value.trim().replace(/[
 const roomCode = value => text(value, 6).toUpperCase();
 function check(condition, message) { if (!condition) throw Error(message); }
 
-export async function startServer({ port = Number(process.env.PORT || 3000), host = process.env.HOST || '0.0.0.0', dbPath = process.env.DB_PATH || 'storage/auction.sqlite', clock = Date.now } = {}) {
+export async function startServer({ port = Number(process.env.PORT || 3000), host = process.env.HOST || '0.0.0.0', dbPath = process.env.DB_PATH || 'storage/auction.sqlite', clock = Date.now,
+  allowedOrigins = (process.env.AUCTION_ALLOWED_ORIGINS || '').split(',').map(origin => origin.trim()).filter(Boolean) } = {}) {
   if (dbPath !== ':memory:') mkdirSync(dirname(dbPath), { recursive: true });
   const db = new DatabaseSync(dbPath);
   db.exec('PRAGMA journal_mode=WAL; CREATE TABLE IF NOT EXISTS rooms (code TEXT PRIMARY KEY, json TEXT NOT NULL)');
@@ -25,11 +26,19 @@ export async function startServer({ port = Number(process.env.PORT || 3000), hos
   const rooms = new Map(db.prepare('SELECT * FROM rooms').all().map(row => [row.code, JSON.parse(row.json)]));
   for (const room of rooms.values()) ensureMatchOptions(room);
   const peers = new Map();
+  const frontendOrigins = new Set(allowedOrigins);
   const app = express();
   app.disable('x-powered-by');
   app.use((_req, res, next) => {
     res.set('X-Content-Type-Options', 'nosniff');
     res.set('Referrer-Policy', 'same-origin');
+    next();
+  });
+  app.use('/api', (req, res, next) => {
+    if (frontendOrigins.has(req.headers.origin)) {
+      res.set('Access-Control-Allow-Origin', req.headers.origin);
+      res.vary('Origin');
+    }
     next();
   });
   app.get('/api/seasons', (_req, res) => res.json(manifest));
@@ -42,8 +51,9 @@ export async function startServer({ port = Number(process.env.PORT || 3000), hos
   const server = createServer(app);
   const io = new Server(server, {
     maxHttpBufferSize: 8192,
+    cors: { origin: (origin, callback) => callback(null, frontendOrigins.has(origin)) },
     allowRequest: (req, callback) => {
-      try { callback(null, !req.headers.origin || new URL(req.headers.origin).host === req.headers.host); }
+      try { callback(null, !req.headers.origin || frontendOrigins.has(req.headers.origin) || new URL(req.headers.origin).host === req.headers.host); }
       catch { callback(null, false); }
     },
   });

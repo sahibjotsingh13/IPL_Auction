@@ -73,3 +73,5 @@ For a non-container host use `npm ci && npm run build` and `npm start`. Configur
 The room creator remains host and can recover using the original browser session. Unfinished rooms resume from the home screen. The app is installable from an HTTPS origin or localhost, with an offline fallback page. Auction and match requests are live network traffic.
 
 On Railway, deploy this repository's Dockerfile, attach a volume at `/game/storage`, configure `DB_PATH=/game/storage/auction.sqlite` and set `RAILWAY_RUN_UID=0` so the service can write to Railway's mounted volume. Generate a public domain targeting port 3000 and set the deployment health check to `/api/seasons`. The [Railway volume documentation](https://docs.railway.com/volumes) describes the mount permissions.
+
+For a free Vercel Hobby frontend, import the repository as a Vite project. In Vercel set `VITE_AUCTION_BACKEND` to the public HTTPS origin running the Node.js service. On the backend set `AUCTION_ALLOWED_ORIGINS` to the exact Vercel site origin. The frontend uses the secure WebSocket endpoint at that backend. Its SQLite files and room timers remain with the Node.js service.

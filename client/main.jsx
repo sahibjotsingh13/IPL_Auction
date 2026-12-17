@@ -11,7 +11,8 @@ import './manager.css';
 import clips from '../public/music/clips.json';
 const Scene = lazy(() => import('./scene.jsx'));
 
-const socket = io({ autoConnect: false });
+const backend = import.meta.env.VITE_AUCTION_BACKEND?.replace(/\/$/, '') || '';
+const socket = io(backend || undefined, { autoConnect: false });
 const sessionKey = 'auction-xi-session';
 const readSession = () => { try { return JSON.parse(localStorage.getItem(sessionKey)); } catch { return null; } };
 const inviteCode = new URLSearchParams(location.search).get('room') || '';
@@ -62,7 +63,7 @@ function App() {
   const host = room?.host === me?.id;
   useEffect(() => () => playlist.current?.dispose(), []);
   useEffect(() => {
-    fetch('/api/seasons').then(response => {
+    fetch(backend + '/api/seasons').then(response => {
       if (!response.ok) throw Error();
       return response.json();
     }).then(setManifest).catch(() => setError('The season archive is unavailable. Reload when connected.'));

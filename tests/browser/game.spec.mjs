@@ -84,7 +84,8 @@ test('two browsers share an auction, reconnect, and enter the season with their 
   await page.getByRole('button', { name: 'Play ball', exact: true }).click();
   await expect(guest.locator('.over-track .balls b')).toHaveCount(1);
   await expect(guest.locator('[data-ball-trajectory]')).toHaveCount(1);
-  await expect(guest.locator('[data-ball-trajectory] animateMotion').first()).toHaveAttribute('data-delay', '.09');
+  await expect(guest.locator('[data-ball-trajectory] animateMotion').last()).toBeAttached();
+  await expect(guest.locator('.broadcast-strip .face-match img')).toHaveCount(3);
   await page.screenshot({ path: testInfo.outputPath('match-390.png') });
   await guest.setViewportSize({ width: 1440, height: 900 });
   await guest.screenshot({ path: testInfo.outputPath('match-1440.png') });

@@ -167,6 +167,23 @@ test('soundtrack shuffle covers all eight clips and avoids repeating the prior c
   assert.deepEqual(new Set(first),new Set(files));
 });
 
+test('the separate Vercel frontend origin can load the archive and connect over WebSocket', async () => {
+  const origin = 'https://auction-xi.example';
+  const service = await startServer({ port:0, host:'127.0.0.1', dbPath:':memory:', allowedOrigins:[origin] });
+  const url = 'http://127.0.0.1:' + service.port;
+  const client = io(url, { transports:['websocket'], extraHeaders:{ Origin:origin }, reconnection:false });
+  try {
+    const feed = url + '/api/seasons';
+    assert.equal((await fetch(feed, { headers:{ Origin:origin } })).headers.get('access-control-allow-origin'),origin);
+    assert.equal((await fetch(feed, { headers:{ Origin:'https://unrelated.example' } })).headers.get('access-control-allow-origin'),null);
+    const room = await client.timeout(3000).emitWithAck('create',{year:2027,name:'Frontend test'});
+    assert.equal(room.ok,true);
+  } finally {
+    client.disconnect();
+    await service.close();
+  }
+});
+
 test('multiplayer authorisation, room isolation, reconnect and SQLite restart recovery', async () => {
   const path = join(mkdtempSync(join(tmpdir(), 'auction-xi-')), 'test.sqlite');
   let now = 100000;

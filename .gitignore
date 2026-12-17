@@ -7,3 +7,4 @@ playwright-report/
 data/source/
 __pycache__/
 debug.log
+.vercel/
