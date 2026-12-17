@@ -184,11 +184,11 @@ function App() {
 
     {screen === 'home' && <main className="home">
       <div className="stadium" aria-hidden="true"/><div className="stadium-overlay" aria-hidden="true"/>
-      <Suspense fallback={null}><Scene/></Suspense>
       <section className="home-copy">
         <div className="eyebrow"><span/> THE IPL AUCTION SIMULATOR</div>
         <h1>BUILD YOUR<br/><em>LEGACY<span>.</span></em></h1>
         <p>Build your squad. Outsmart your rivals.<br/>Take your seat at the IPL auction table.</p>
+        <Suspense fallback={<div className="game-scene scene-stadium" aria-hidden="true"/>}><Scene/></Suspense>
         <div className="mode-grid">
           <button className="mode primary" onClick={() => browse('solo')}><Gavel size={23}/><span><strong>Single Player</strong><small>Take on AI franchises</small></span><ArrowRight className="arrow" size={19}/></button>
           <button className="mode" onClick={() => browse('multi')}><Users size={23}/><span><strong>Create Room</strong><small>Host a private auction</small></span><ArrowRight className="arrow" size={19}/></button>

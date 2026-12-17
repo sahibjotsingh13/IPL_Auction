@@ -1,7 +1,13 @@
 import React, { useState } from 'react';
 import portraits from '../public/portraits.json';
 
+const likenesses = {
+  'Ruturaj Gaikwad': '/faces/illustrated/ruturaj-gaikwad.webp',
+  'Sarfaraz Khan': '/faces/illustrated/sarfaraz-khan.webp',
+};
+
 function illustratedPortrait(name) {
+  if (likenesses[name]) return likenesses[name];
   const index = [...name].reduce((hash, character) => (Math.imul(hash, 31) + character.codePointAt(0)) >>> 0, 17) % 12;
   return '/faces/illustrated/player-' + String(index + 1).padStart(2, '0') + '.webp';
 }

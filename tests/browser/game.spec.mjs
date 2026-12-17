@@ -22,6 +22,11 @@ test('mobile and desktop menu layouts, archive, manifest and health', async ({ p
   for (const width of [320, 360, 390, 430, 768, 1440]) {
     await page.setViewportSize({ width, height: width < 500 ? 844 : 900 });
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(width);
+    if (width <= 430) {
+      const stadium = await page.locator('.scene-stadium').boundingBox();
+      expect(stadium.width).toBeGreaterThan(width * .87);
+      expect(stadium.height).toBeGreaterThanOrEqual(225);
+    }
     if (width !== 320) await page.screenshot({ path: testInfo.outputPath('home-' + width + '.png') });
   }
   await page.getByRole('button', { name: 'Historical Auction Archive' }).click();
