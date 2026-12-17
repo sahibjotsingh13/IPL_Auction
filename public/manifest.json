@@ -1,0 +1,14 @@
+{
+  "id": "/",
+  "name": "AUCTION XI — Build Your Legacy",
+  "short_name": "AUCTION XI",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "theme_color": "#070b14",
+  "background_color": "#070b14",
+  "icons": [
+    { "src": "/app-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/app-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

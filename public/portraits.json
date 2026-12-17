@@ -1,0 +1,100 @@
+{
+  "Virat Kohli": {
+    "src": "/faces/virat-kohli.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Virat_Kohli_portrait.jpg",
+    "artist": "Anand Anil",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "Rohit Sharma": {
+    "src": "/faces/rohit-sharma.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Rohit_Sharma_during_the_India_vs_Australia_4th_Test_match_at_Narendra_Modi_Stadium.jpg",
+    "artist": "Prime Minister’s Office, Government of India",
+    "license": "GODL India",
+    "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+  },
+  "MS Dhoni": {
+    "src": "/faces/ms-dhoni.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:MS_Dhoni_2016.jpg",
+    "artist": "Amardeep Singh",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "Jasprit Bumrah": {
+    "src": "/faces/jasprit-bumrah.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Jasprit_Bumrah.jpg",
+    "artist": "CRICKETNEXT",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "Mitchell Starc": {
+    "src": "/faces/mitchell-starc.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Mitchell_Starc_2023.jpg",
+    "artist": "Prime Video AU & NZ",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "Rishabh Pant": {
+    "src": "/faces/rishabh-pant.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Rishabh_Pant.jpg",
+    "artist": "Prime Minister’s Office, Government of India",
+    "license": "GODL India",
+    "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+  },
+  "Hardik Pandya": {
+    "src": "/faces/hardik-pandya.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Hardik_Pandya_in_PMO_New_Delhi.jpg",
+    "artist": "Prime Minister’s Office, Government of India",
+    "license": "GODL India",
+    "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+  },
+  "Jos Buttler": {
+    "src": "/faces/jos-buttler.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Jos_Buttler_in_2023.jpg",
+    "artist": "Number 10",
+    "license": "Open Government Licence 3.0",
+    "licenseUrl": "https://www.nationalarchives.gov.uk/doc/open-government-licence/version/3/"
+  },
+  "Shreyas Iyer": {
+    "src": "/faces/shreyas-iyer.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Shreyas_Iyer_Captain.jpg",
+    "artist": "The Tigers Squadron",
+    "license": "CC0 1.0",
+    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  "Pat Cummins": {
+    "src": "/faces/pat-cummins.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Pat_Cummins_fielding_Ashes_2021_%28cropped%29.jpg",
+    "artist": "SirWellsy99",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "Kagiso Rabada": {
+    "src": "/faces/kagiso-rabada.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Rabada.jpg",
+    "artist": "Blue Square Thing",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "Shubman Gill": {
+    "src": "/faces/shubman-gill.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Shubman_Gill.jpg",
+    "artist": "CRICKETNEXT",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/"
+  },
+  "Ravindra Jadeja": {
+    "src": "/faces/ravindra-jadeja.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Ravindra_Jadeja_in_PMO_New_Delhi.jpg",
+    "artist": "Prime Minister’s Office, Government of India",
+    "license": "GODL India",
+    "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+  },
+  "Yuzvendra Chahal": {
+    "src": "/faces/yuzvendra-chahal.webp",
+    "source": "https://commons.wikimedia.org/wiki/File:Yuzvendra_Chahal_in_PMO_New_Delhi.jpg",
+    "artist": "Prime Minister’s Office, Government of India",
+    "license": "GODL India",
+    "licenseUrl": "https://data.gov.in/sites/default/files/Gazette_Notification_OGDL.pdf"
+  }
+}

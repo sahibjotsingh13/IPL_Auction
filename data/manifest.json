@@ -1,0 +1,74 @@
+[
+  {
+    "year": 2027,
+    "format": "Mini",
+    "playable": true,
+    "validation": "Verified opening squad counts and auction list",
+    "poolComplete": true,
+    "retentionComplete": true,
+    "announcedCount": 282,
+    "expectedCount": 295,
+    "actualCount": 295,
+    "teamCount": 10,
+    "missing": [
+      "called vs. uncalled unsold players",
+      "full pre-auction statistics"
+    ],
+    "summary": "295 published auction players. 68 official historical sales.",
+    "sources": [
+      "https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/b633d1609992f6d5e4b1ba340ecf1be2/TATA_IPL_2027_Auction_List_16th_December.pdf",
+      "https://www.iplt20.com/auction/2027/sold",
+      "https://www.iplt20.com/news/article/tata-ipl-2027-player-auction-list-announced",
+      "https://www.iplt20.com/cms/files/jot2qw8s50z1/1YiPT45UgZ1olwgjsAjlG4/923c2a85f32a8e6b054a4b553ed98fe0/TATA_IPL_2027_-_Retained_Player_List.pdf",
+      "https://www.iplt20.com/news/article/ipl-governing-council-announces-tata-ipl-player-regulations-2025-27"
+    ]
+  },
+  {
+    "year": 2026,
+    "format": "Mini",
+    "playable": true,
+    "validation": "Verified opening squad counts and auction list",
+    "poolComplete": true,
+    "retentionComplete": true,
+    "announcedCount": 350,
+    "expectedCount": 369,
+    "actualCount": 369,
+    "teamCount": 10,
+    "missing": [
+      "called vs. uncalled unsold players",
+      "full pre-auction statistics"
+    ],
+    "summary": "369 published auction players. 77 official historical sales.",
+    "sources": [
+      "https://www.iplt20.com/cms/files/jot2qw8s50z1/6I7aEzrceYYpeUVi2qZm3/ce1814c9d6d5b2a8e112f45202804884/TATA-IPL-2026-Auction-List-8.12.25.pdf",
+      "https://www.iplt20.com/auction/2026/sold",
+      "https://www.iplt20.com/news/article/tata-ipl-2026-player-auction-list-announced",
+      "https://www.iplt20.com/cms/files/jot2qw8s50z1/1LXGg547XOLG4WJIDs5zXj/522255a812aba04723a2557714749115/TATA_IPL_2026_-_Playing_Squad_-_15.11.2025.pdf",
+      "https://www.iplt20.com/news/article/ipl-governing-council-announces-tata-ipl-player-regulations-2025-27"
+    ]
+  },
+  {
+    "year": 2025,
+    "format": "Mega",
+    "playable": true,
+    "validation": "Verified opening squad counts and auction list",
+    "poolComplete": true,
+    "retentionComplete": true,
+    "announcedCount": 574,
+    "expectedCount": 577,
+    "actualCount": 577,
+    "teamCount": 10,
+    "missing": [
+      "called vs. uncalled unsold players",
+      "full pre-auction statistics"
+    ],
+    "summary": "577 published auction players. 182 official historical sales.",
+    "sources": [
+      "https://www.iplt20.com/cms/files/jot2qw8s50z1/6E2lO7kLr5D84oVOWK5ObY/528abc7f4c308e5454e22988a2081107/IPL_2025_Auction_List_Nov_19.pdf",
+      "https://www.iplt20.com/auction/2025/sold",
+      "https://www.iplt20.com/news/article/tata-ipl-2025-player-auction-list-announced",
+      "https://www.iplt20.com/cms/files/jot2qw8s50z1/7a6GEXbjtPPPsKin7AJNcm/8aa5d3365eb6f019ab8226f42713095e/IPL-2025-Retained-Players.pdf",
+      "https://www.iplt20.com/news/article/ipl-governing-council-announces-tata-ipl-player-regulations-2025-27"
+    ]
+  }
+]

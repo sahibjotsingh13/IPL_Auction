@@ -1,0 +1,9 @@
+node_modules/
+dist/
+storage/
+.env
+test-results/
+playwright-report/
+data/source/
+__pycache__/
+debug.log

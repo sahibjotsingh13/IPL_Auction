@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#080f1e"/><stop offset=".58" stop-color="#182d45"/><stop offset="1" stop-color="#101c2b"/></linearGradient>
+<radialGradient id="haze"><stop stop-color="#9ebeda" stop-opacity=".54"/><stop offset="1" stop-color="#376795" stop-opacity="0"/></radialGradient>
+<radialGradient id="light"><stop stop-color="#fffce9"/><stop offset=".13" stop-color="#f5e6a8" stop-opacity=".63"/><stop offset=".5" stop-color="#98bedb" stop-opacity=".15"/><stop offset="1" stop-color="#98bedb" stop-opacity="0"/></radialGradient>
+<linearGradient id="field" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#203f47"/><stop offset=".55" stop-color="#173d36"/><stop offset="1" stop-color="#070f17"/></linearGradient>
+<pattern id="crowd" width="27" height="19" patternUnits="userSpaceOnUse"><path d="M2 3h2m7 8h2m4-8h1m8 11h1M4 17h1" stroke="#859bb8" opacity=".45"/><path d="M8 4h1m13 4h2m-5 10h2" stroke="#e7bb68" opacity=".55"/></pattern>
+<pattern id="lamps" width="17" height="16" patternUnits="userSpaceOnUse"><circle cx="8" cy="8" r="4" fill="#fff7d0"/><circle cx="8" cy="8" r="7" fill="#ffe391" opacity=".22"/></pattern>
+</defs>
+<path fill="url(#sky)" d="M0 0h1440v900H0z"/>
+<ellipse fill="url(#haze)" cx="1010" cy="425" rx="660" ry="350"/>
+<g opacity=".55" fill="#121a2b"><path d="M0 592 154 515l167 36 165-75 172 48 175-67 134 40 205-67 258 76v177H0z"/><path d="M0 631l230-76 175 11 163-79 189 38 196-15 121-72 120 82 246-57v219H0z"/></g>
+<path fill="#101929" d="M0 455q300 190 700 174 393-14 740-208v295H0z"/>
+<path fill="url(#crowd)" d="M0 481q353 179 710 166 370-12 730-201v239q-300 40-733 44Q259 727 0 691z"/>
+<g fill="none"><path d="M0 507q345 176 709 159 366-13 731-203M0 551q345 151 710 143 370-13 730-179M0 606q345 125 711 117 390-9 729-149" stroke="#364966" stroke-width="9"/><path d="M0 507q345 176 709 159 366-13 731-203M0 551q345 151 710 143 370-13 730-179M0 606q345 125 711 117 390-9 729-149" stroke="#b7d2f1" stroke-opacity=".44" stroke-width="2"/></g>
+<path fill="url(#field)" d="M0 732q762-101 1440-43v211H0z"/>
+<path fill="#6a7f73" opacity=".13" d="m564 900 436-209 101-2-294 211zm430 0 178-212 95 2-61 210z"/>
+<path fill="#ad9272" opacity=".75" d="m1086 746 147-3 70 35-217 8z"/>
+<path fill="none" stroke="#c4d7ce" stroke-opacity=".56" stroke-width="2" d="m1091 750 151-3m-145 34 190-7M560 805q160-104 515-110 204-5 365 50"/>
+<g stroke="#53667a" stroke-width="6"><path d="M1165 575V227m49 333V227m-49 51 49 40-49 41 49 40-49 41 49 40M774 609V335m36 267V335m-36 40 36 45-36 44 36 44-36 45"/></g>
+<g fill="#1b2939" stroke="#8e9baa" stroke-width="2"><path d="M1100 181h180v62h-180zM744 305h97v39h-97z"/></g>
+<path fill="url(#lamps)" d="M1104 188h170v48h-170zM745 307h95v33h-95z"/>
+<ellipse fill="url(#light)" cx="1190" cy="215" rx="330" ry="279"/><ellipse fill="url(#light)" cx="792" cy="326" rx="190" ry="170"/>
+<g fill="#f6d880" opacity=".75"><circle cx="1274" cy="465" r="2"/><circle cx="993" cy="246" r="2"/><circle cx="924" cy="522" r="2"/><circle cx="1133" cy="442" r="1.5"/><circle cx="1365" cy="277" r="1.4"/><circle cx="873" cy="418" r="1.3"/><circle cx="1310" cy="564" r="1.5"/><circle cx="1403" cy="450" r="2"/></g>
+</svg>
